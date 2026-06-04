@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anta DIOP | Portfolio Professionnel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="#accueil" class="logo">Anta<span>.Diop</span></a>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                    <li><a href="#competences" class="nav-link">Compétences</a></li>
+                    <li><a href="#projets" class="nav-link">Projets</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero section" id="accueil">
+            <div class="hero-container container">
+                <div class="hero-data">
+                    <span class="hero-greeting">Bonjour, je suis</span>
+                    <h1 class="hero-title">Anta Diop</h1>
+                    <h2 class="hero-subtitle">Étudiante en Licence 2 Informatique</h2>
+                    <p class="hero-description">
+                        Future développeuse Full-Stack & entrepreneuse passionnée par la tech, le web design et l'administration réseau. Basée à Dakar, Sénégal.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+                        <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section id-reveal" id="a-propos">
+            <div class="container">
+                <h2 class="section-title">À Propos de Moi</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Actuellement en <strong>Licence 2 d'Informatique à l'ISI Dakar (Institut Supérieur d'Informatique)</strong>, j'allie rigueur académique et projets concrets pour forger mon profil de développeuse full-stack.</p>
+                        <p>Mon parcours ne s'arrête pas au code : je possède une forte sensibilité pour le design d'interface et une vision entrepreneuriale affirmée. Je suis notamment la fondatrice de <strong>Maison Sayelle</strong>, une marque indépendante dédiée aux accessoires de luxe.</p>
+                        <p>Cette double casquette me permet d'aborder les défis techniques avec une vision globale, orientée produit et satisfaction utilisateur.</p>
+                    </div>
+                    <div class="about-box-container">
+                        <div class="about-box">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>Formation</h3>
+                            <p>L2 Informatique - ISI Dakar</p>
+                        </div>
+                        <div class="about-box">
+                            <i class="fa-solid fa-gem"></i>
+                            <h3>Vision</h3>
+                            <p>Tech & Entrepreneuriat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section id-reveal" id="competences">
+            <div class="container">
+                <h2 class="section-title">Mes Compétences</h2>
+                <div class="skills-grid">
+                    <div class="skills-card">
+                        <div class="skills-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Langages & Web</h3>
+                        <div class="badges-container">
+                            <span class="badge">HTML5</span>
+                            <span class="badge">CSS3</span>
+                            <span class="badge">Bootstrap</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">PHP</span>
+                            <span class="badge">SQL</span>
+                            <span class="badge">C++</span>
+                            <span class="badge">Java</span>
+                            <span class="badge">Python</span>
+                        </div>
+                    </div>
+                    <div class="skills-card">
+                        <div class="skills-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                        <h3>Outils & Environnement</h3>
+                        <div class="badges-container">
+                            <span class="badge">VS Code</span>
+                            <span class="badge">IntelliJ</span>
+                            <span class="badge">Git / GitHub</span>
+                            <span class="badge">VirtualBox</span>
+                            <span class="badge">Cisco Packet Tracer</span>
+                            <span class="badge">WordPress</span>
+                            <span class="badge">Elementor</span>
+                        </div>
+                    </div>
+                    <div class="skills-card">
+                        <div class="skills-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Systèmes & Réseaux</h3>
+                        <div class="badges-container">
+                            <span class="badge">Windows Server</span>
+                            <span class="badge">Active Directory</span>
+                            <span class="badge">Gestion de réseaux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section id-reveal" id="projets">
+            <div class="container">
+                <h2 class="section-title">Mes Réalisations</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-content">
+                            <span class="project-tag">Java</span>
+                            <h3>Gestion des Notes</h3>
+                            <p>Application logicielle robuste développée en Java permettant de centraliser l'administration des étudiants, des modules et le calcul automatisé des moyennes.</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <span class="project-tag">SQL & BDD</span>
+                            <h3>Conception de Bases de Données</h3>
+                            <p>Modélisation et requêtage avancé (jointures complexes, contraintes d'intégrité) pour des architectures de données applicatives et systèmes d'élections.</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <span class="project-tag">WordPress / CMS</span>
+                            <h3>Sites Web d'Entreprise</h3>
+                            <p>Création et intégration de sites vitrines professionnels responsives optimisés avec WordPress et Elementor, incluant des architectures de services fluides.</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fa-solid fa-globe"></i> Visiter</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-content">
+                            <span class="project-tag">PHP & Full-Stack</span>
+                            <h3>Composants Web Dynamiques</h3>
+                            <p>Développement de modules PHP natifs autonomes (systèmes de login sécurisés, gestionnaires de tâches back-end, formulaires dynamiques).</p>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code source</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section id-reveal" id="contact">
+            <div class="container">
+                <h2 class="section-title">Me Contacter</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Restons en contact</h3>
+                        <p>Une opportunité, une collaboration sur un projet web, ou une question sur mon profil ? N'hésitez pas à m'envoyer un message.</p>
+                        <div class="social-links">
+                            <a href="https://github.com" target="_blank" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Votre nom" required>
+                            <span class="error-msg" id="name-error">Le nom doit contenir au moins 2 caractères.</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Votre email" required>
+                            <span class="error-msg" id="email-error">Veuillez entrer une adresse email valide.</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+                            <span class="error-msg" id="message-error">Le message ne peut pas être vide.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        <div class="success-toast" id="success-toast">Message envoyé avec succès !</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Anta DIOP. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
